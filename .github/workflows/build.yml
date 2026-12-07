@@ -10,3 +10,4 @@ jobs:
       release: ${{ github.ref == 'refs/heads/main' }}
       build_dep: |
         gardenlinux/package-zlib 1.3.dfsg+really1.3.2-3gl0+bp2150
+        gardenlinux/bp-package-debhelper 14.5gl0+bp2150
